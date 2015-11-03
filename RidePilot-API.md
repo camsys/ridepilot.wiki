@@ -50,7 +50,7 @@ Create a new trip.
 * `pickup_time` [ISO8601]
 * `dropoff_time` [ISO8601]
 
-Response:
+***Response***
 * `error` [string]
 * `trip_id` [integer] optional
 * `status` [status_object] e.g., {code: ‘requested’, name: “Requested”, message: ‘This trip has been requested’}
