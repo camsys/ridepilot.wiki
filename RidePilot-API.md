@@ -29,3 +29,31 @@ Validate a Customer ID against a token. Used to associate a 1-Click Traveler wit
 
 **Response**
 * `error` [string]
+
+### 2 Create Trip
+
+Create a new trip.
+
+**POST** `create_trip`
+	
+**Data**
+* `customer_id` [string]
+* `customer_token` [string]
+* `provider_id` [string]
+* `trip_purpose` [string] RidePilot Trip Purpose
+* `leg` [string] (1: first leg, 2: second leg, etc.)
+* `from_address` {address: [Google Places API Format: See Appendix], address_name: [string], note: [string], in_district: [boolean]}
+* `to_address` {address: [Google Places API Format: See Appendix], address_name: [string], note: [string], in_district: [boolean]}
+* `guests` [integer]
+* `attendants` [integer]
+* `mobility_devices` [integer] “How many wheelchairs are in this trip?”
+* `pickup_time` [ISO8601]
+* `dropoff_time` [ISO8601]
+
+Response:
+* `error` [string]
+* `trip_id` [integer] optional
+* `status` [status_object] e.g., {code: ‘requested’, name: “Requested”, message: ‘This trip has been requested’}
+* `pickup_time` [ISO8601]
+* `dropoff_time` [ISO8601]
+* `comments` [string]
