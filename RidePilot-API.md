@@ -131,3 +131,16 @@ Confirm that a provider has correctly configured a booking profile.
 * ***error*** string
 
 ## Appendix: Google Places Example
+
+The following is an example of using a Google Place to represent an address in RidePilot.
+
+| RidePilot Value | Google Place Details Value| |
+| --- | --- | --- |
+| Building Name | name | Optional |
+| Street Address | address_components ↠ [street_address] | Required |
+| City | address_components ↠ [locality, political] | Required |
+| State | address_components ↠ [administrative_area_level_1, political] | Required |
+| Zipcode | address_components ↠ [postal_code] | Optional |
+| Phone Number | formatted_phone_number | Optional |
+| Longitude | geometry ↠ location ↠ lat | Required |
+| Latitude | geometry ↠ location ↠ lng | Required |
