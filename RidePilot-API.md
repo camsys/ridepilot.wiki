@@ -92,8 +92,6 @@ Get the trip status for a given trip.
 
 The possible trip statuses are shown below:
 
-
-
 | Status | Names | Description |
 | --- | --- | --- |
 | requested | Requested | Trip has been requested but not assigned to a Run or a Cab, or canceled |
@@ -105,3 +103,31 @@ The possible trip statuses are shown below:
 | ns | No Show | No Show |
 | comp | Completed | Trip completed |
 
+### 5 Cancel Trip
+
+Cancel a booked trip.
+
+**GET** `trip_status`
+	
+**Data**
+* ***customer_id*** string
+* ***customer_token*** string
+* **trip_id*** integer
+
+**Response**
+* ***error*** string
+
+
+### 6 Authenticate Provider
+
+Confirm that a provider has correctly configured a booking profile.
+
+**GET** `authenticate_provider`
+	
+**Data**
+* ***provider_id*** string
+
+**Response**
+* ***error*** string
+
+## Appendix: Google Places Example
