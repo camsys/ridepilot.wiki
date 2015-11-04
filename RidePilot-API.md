@@ -152,7 +152,7 @@ Example of Google Place Details format can be found [HERE](https://developers.go
 
 > 100 Cambridge Park Drive
 
-> Cambridge, MA 02140> 
+> Cambridge, MA 02140
 
 > (617) 354-0167
 
