@@ -57,3 +57,17 @@ Create a new trip.
 * ***pickup_time*** ISO8601
 * ***dropoff_time*** ISO8601
 * ***comments*** string
+
+### 3 Trip Purposes
+
+Get a list of trip purposes for a provider.
+
+**GET** `trip_purposes`
+	
+**Data**
+* ***provider_id*** string
+
+**Response**
+* ***error*** string
+* ***trip_purposes*** array of trip_purpose objects e.g., `[{name: ‘Medical’, code: ‘1’}, {name: ‘Grocery, code: ‘2’}, . . . ]`
+
