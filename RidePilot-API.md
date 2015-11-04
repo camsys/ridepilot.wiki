@@ -145,4 +145,4 @@ The following is an example of using a Google Place to represent an address in R
 | Longitude | geometry ↠ location ↠ lat | Required |
 | Latitude | geometry ↠ location ↠ lng | Required |
 
-Example of Google Place Details format can be found [here | https://developers.google.com/places/web-service/details]:
+Example of Google Place Details format can be found [here](https://developers.google.com/places/web-service/details):
