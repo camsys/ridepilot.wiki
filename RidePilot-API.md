@@ -135,7 +135,7 @@ Confirm that a provider has correctly configured a booking profile.
 The following is an example of using a Google Place to represent an address in RidePilot.
 
 | RidePilot Value | Google Place Details Value| |
-| --- | --- | --- |
+| ---------- | --- | --- |
 | Building Name | name | Optional |
 | Street Address | address_components ↠ [street_address] | Required |
 | City | address_components ↠ [locality, political] | Required |
