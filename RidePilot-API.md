@@ -71,3 +71,24 @@ Get a list of trip purposes for a provider.
 * ***error*** string
 * ***trip_purposes*** array of trip_purpose objects e.g., `[{name: ‘Medical’, code: ‘1’}, {name: ‘Grocery, code: ‘2’}, . . . ]`
 
+### 4 Trip Status
+
+Get the trip status for a given trip.
+
+**GET** `trip_status`
+	
+**Data**
+* ***customer_id*** string
+* ***customer_token*** string
+* **trip_id*** integer
+
+**Response**
+* ***error*** string
+* ***trip_id*** integer (optional)
+* ***status*** status_object `{code: 'requested', name: 'Requested', message: 'This trip has been requested'}`
+* ***pickup_time*** ISO8601
+* ***dropoff_time*** ISO8601
+* ***comments*** string
+
+
+
