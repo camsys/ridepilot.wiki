@@ -94,13 +94,13 @@ The possible trip statuses are shown below:
 
 
 
-|Status|Names|Description|
-|requested|Requested|Trip has been requested but not assigned to a Run or a Cab, or canceled|
-|scheduled|Scheduled|Trip has been assigned to a Run|
-|scheduled_to_cab|Scheduled to Cab|Trip has been assigned to a Cab|
-|unmet|Unmet|Unmet Need|
-|td|Turned Down|Trip request was turned down by Provider|
-|canc|Canceled|Trip was canceled by the Customer|
-|ns|No Show|No Show|
-|comp|Completed|Trip completed|
+| Status | Names | Description |
+| requested | Requested | Trip has been requested but not assigned to a Run or a Cab, or canceled |
+| scheduled | Scheduled | Trip has been assigned to a Run |
+| scheduled_to_cab | Scheduled to Cab | Trip has been assigned to a Cab |
+| unmet | Unmet | Unmet Need |
+| td | Turned Down | Trip request was turned down by Provider |
+| canc | Canceled | Trip was canceled by the Customer |
+| ns | No Show | No Show |
+| comp | Completed | Trip completed |
 
