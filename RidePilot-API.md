@@ -148,9 +148,51 @@ The following is an example of using a Google Place to represent an address in R
 Example of Google Place Details format can be found [HERE](https://developers.google.com/places/web-service/details).
 
 ### Example
-`Cambridge Systematics`
-`100 Cambridge Park Drive`
-`Cambridge, MA 02140`
-`(617) 354-0167`
+> Cambridge Systematics
+
+> 100 Cambridge Park Drive
+
+> Cambridge, MA 02140> 
+
+> (617) 354-0167
+
+The address above is represented with the Google Places API as the JSON below.
+    
+    { 
+        “address_components” : [
+	    {
+	        “long_name”: “100 Cambridge Park Drive”,
+	        “short_name”: “100 Cambridge Park Drive”,
+	        “types” : [ “street_address”]
+	    },
+	    {
+	        “long_name”: “Cambridge”,
+	        “short_name”: “Cambridge”,
+	        “types” : [ “locality”, “political”]
+	    },
+	    {
+	        “long_name”: “Massachusetts”,
+	        “short_name”: “MA”,
+	         “types” : [“administrative_area_level_1”, “political”]
+	    },
+	    {
+	        “long_name”: “02140”,
+	        “short_name”: “02140”,
+    	        “types” : [ “postal_code”]
+            }
+        ],
+        “formatted_phone_number”: “(617) 354-0167”, 
+        “geometry” : {
+            “location” : {
+	        “lat” : 42.394307,
+                “lng” :  -71.144707
+            }
+        },
+        “name” : “Cambridge Systematics”
+    }
 
 
+The items below are not well-represented with the Google Places API, although they are used by RidePilot. These fields can be passed in addition to the Google Place as shown in Section 2.2: Create Trip.
+* ***address_name*** string (This field is used to label an address as Home, Work, Doctor, etc.)
+* ***notes*** string (Additional comments related to the address)
+* ***in_district*** boolean (Is the address within the Provider district?)
