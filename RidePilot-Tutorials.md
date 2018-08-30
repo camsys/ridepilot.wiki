@@ -410,10 +410,12 @@ Dispatchers can message drivers from the CAD/AVL page.
 
 ## Reporting
 
+This section is only for newly implemented reports in V3.0. All previous reports (V1.0 and V2.0) are listed in 'Previous Reports' dropdown including some old custom reports and a few ad-hoc reports. 
+
 ### Viewing Reports
 
 1. Go to the 'Reports' tab
-1. Select a report from the dropdown
+1. Select a report from the 'New Reports' dropdown
 1. Filtering and export options will display based on the type of report:
     * Date Range - Only include data from the chosen date range.
     * Customer, Driver, Vehicle, Runs dropdown - Select a specific customer, driver, vehicle, or run to filter the report by. Dependent on current selected report
@@ -438,6 +440,7 @@ Reports with specific filter and option settings can be saved.
 ### NTD Report
 
 The NTD Report includes only trips that are assigned an NTD reportable funding source.
+
 To create an NTD funding source:
 1. Go to the 'System Admin' tab
 1. Click on the 'Lookup Tables' link
